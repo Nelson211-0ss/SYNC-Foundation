@@ -1,0 +1,146 @@
+/* Form fields */
+
+.sy-form {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.sy-form__row {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.sy-form fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2);
+}
+
+.sy-form__status {
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  font-size: 15px;
+  line-height: 24px;
+}
+
+.sy-form__status[hidden] {
+  display: none;
+}
+
+.sy-form__status.is-info {
+  background: var(--gold-soft);
+  color: var(--ink);
+}
+
+.sy-form__status.is-success {
+  background: var(--green-soft);
+  color: var(--ink);
+}
+
+@media (min-width: 640px) {
+  .sy-form__row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.sy-field {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.sy-field label,
+.sy-field legend {
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 20px;
+  color: var(--ink);
+  padding: 0;
+}
+
+.sy-field .sy-req {
+  color: var(--danger);
+}
+
+.sy-field input,
+.sy-field select,
+.sy-field textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: var(--space-3);
+  font: inherit;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+}
+
+.sy-field textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.sy-field input:focus-visible,
+.sy-field select:focus-visible,
+.sy-field textarea:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 1px;
+  border-color: var(--brand-deep);
+}
+
+.sy-field__help {
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+.sy-field__error {
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--danger);
+  font-weight: 600;
+  margin: 0;
+}
+
+.sy-field__error:empty {
+  display: none;
+}
+
+.sy-field.has-error input,
+.sy-field.has-error select,
+.sy-field.has-error textarea {
+  border-color: var(--danger);
+  border-width: 2px;
+}
+
+.sy-choice {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  min-height: 44px;
+  font-size: 15px;
+}
+
+.sy-choice input {
+  width: 20px;
+  height: 20px;
+  min-height: 0;
+  accent-color: var(--brand-deep);
+}
+
+.sy-form-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+}
+
+@media (min-width: 640px) {
+  .sy-form-card {
+    padding: var(--space-8);
+  }
+}

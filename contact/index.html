@@ -56,7 +56,7 @@
                     <p class="sy-eyebrow">One connected approach</p>
                     <h3>Seven pillars, led by young people</h3>
                     <p>Health, water, food, skills, data, culture and protection work together.</p>
-                    <div class="sy-btn-row"><a class="sy-pill-btn sy-pill-btn--sm" href="../get-involved/#partner">Partner with us</a><a class="sy-pill-btn sy-pill-btn--sm sy-pill-btn--outline" href="../donate/">Donate</a></div>
+                    <div class="sy-btn-row"><a class="sy-pill-btn sy-pill-btn--sm" href="../get-involved/#partner">Partner with us</a><a class="sy-pill-btn sy-pill-btn--outline sy-pill-btn--sm" href="../donate/">Donate</a></div>
                   </div>
                 </aside>
               </div>
@@ -76,16 +76,16 @@
 
   <main id="main">
 <section class="sy-page-hero" aria-labelledby="page-title">
-      <img class="sy-page-hero__bg" src="../assets/img/photos/banner-contact.webp" alt="" width="1600" height="560" fetchpriority="high">
-      <div class="sy-container">
-        <ol class="sy-breadcrumb" aria-label="Breadcrumb"><li><a href="../">Home</a></li><li aria-current="page">Contact</li></ol>
-        <p class="sy-eyebrow">Contact</p>
-        <h1 id="page-title">Talk to us</h1>
-        <p class="sy-lead">Questions about partnerships, volunteering or our programs? Send us a message and our team will reply.</p>
-      </div>
-    </section>
+  <img class="sy-page-hero__bg" src="../assets/img/photos/banner-contact.webp" alt="" width="1600" height="560" fetchpriority="high">
+  <div class="sy-container">
+    <ol class="sy-breadcrumb" aria-label="Breadcrumb"><li><a href="../">Home</a></li><li aria-current="page">Contact</li></ol>
+    <p class="sy-eyebrow">Contact</p>
+    <h1 id="page-title">Talk to us</h1>
+    <p class="sy-lead">Questions about partnerships, volunteering or our programs? Send us a message and our team will reply.</p>
+  </div>
+</section>
 
-    <section class="sy-section sy-overlap" aria-labelledby="contact-title">
+<section class="sy-overlap sy-section" aria-labelledby="contact-title">
       <div class="sy-container sy-split sy-split--top">
         <div>
           <h2 id="contact-title">Our details</h2>
@@ -99,37 +99,35 @@
           <div class="sy-photo sy-photo--ocean sy-map sy-mt-12" role="img" aria-label="Placeholder for a map of the office location in Juba"><span class="sy-photo__label">Map: Juba office</span></div>
         </div>
         <div class="sy-form-card" data-reveal>
-          <h3>Send a message</h3>
-          <form class="sy-form" data-sy-form novalidate>
-            <input type="hidden" name="form" value="contact">
-            <div class="sy-form__row">
-              <div class="sy-field">
-                <label for="c-name">Full name <span class="sy-req" aria-hidden="true">*</span></label>
-                <input id="c-name" name="name" type="text" autocomplete="name" required data-error="Enter your full name." aria-describedby="c-name-help c-name-err">
-                <p class="sy-field__help" id="c-name-help">As you would like us to address you.</p>
-                <p class="sy-field__error" id="c-name-err" aria-live="polite"></p>
-              </div>
-              <div class="sy-field">
-                <label for="c-email">Email <span class="sy-req" aria-hidden="true">*</span></label>
-                <input id="c-email" name="email" type="email" autocomplete="email" required data-error="Enter a full email address, like name@example.org" aria-describedby="c-email-err">
-                <p class="sy-field__error" id="c-email-err" aria-live="polite"></p>
-              </div>
-            </div>
-            <div class="sy-field">
-              <label for="c-topic">Topic</label>
-              <select id="c-topic" name="topic">
-                <option>General question</option><option>Partnership</option><option>Volunteering</option><option>Donations</option><option>Media</option>
-              </select>
-            </div>
-            <div class="sy-field">
-              <label for="c-msg">Message <span class="sy-req" aria-hidden="true">*</span></label>
-              <textarea id="c-msg" name="message" required data-error="Write a short message so we know how to help." aria-describedby="c-msg-err"></textarea>
-              <p class="sy-field__error" id="c-msg-err" aria-live="polite"></p>
-            </div>
-            <div class="sy-form__status" role="status" tabindex="-1" hidden></div>
-            <div><button class="sy-btn sy-btn--primary" type="submit">Send message</button></div>
-          </form>
-        </div>
+  <h3>Send a message</h3>
+  <form class="sy-form" data-sy-form novalidate>
+    <input type="hidden" name="form" value="contact">
+<div class="sy-form__row">
+<div class="sy-field">
+  <label for="c-name">Full name <span class="sy-req" aria-hidden="true">*</span></label>
+  <input id="c-name" name="name" required data-error="Enter your full name." aria-describedby="c-name-help c-name-err" type="text" autocomplete="name">
+  <p class="sy-field__help" id="c-name-help">As you would like us to address you.</p>
+  <p class="sy-field__error" id="c-name-err" aria-live="polite"></p>
+</div>
+<div class="sy-field">
+  <label for="c-email">Email <span class="sy-req" aria-hidden="true">*</span></label>
+  <input id="c-email" name="email" required data-error="Enter a full email address, like name@example.org" aria-describedby="c-email-err" type="email" autocomplete="email">
+  <p class="sy-field__error" id="c-email-err" aria-live="polite"></p>
+</div>
+</div>
+<div class="sy-field">
+  <label for="c-topic">Topic</label>
+  <select id="c-topic" name="topic"><option>General question</option><option>Partnership</option><option>Volunteering</option><option>Donations</option><option>Media</option></select>
+</div>
+<div class="sy-field">
+  <label for="c-msg">Message <span class="sy-req" aria-hidden="true">*</span></label>
+  <textarea id="c-msg" name="message" required data-error="Write a short message so we know how to help." aria-describedby="c-msg-err"></textarea>
+  <p class="sy-field__error" id="c-msg-err" aria-live="polite"></p>
+</div>
+    <div class="sy-form__status" role="status" tabindex="-1" hidden></div>
+    <div><button class="sy-btn sy-btn--primary" type="submit">Send message</button></div>
+  </form>
+</div>
       </div>
     </section>
   </main>

@@ -1,0 +1,123 @@
+/* Icons, tags and photos */
+
+.sy-icon {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+  stroke-width: 2;
+}
+
+[data-icon] {
+  display: inline-flex;
+}
+
+.sy-tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 2px var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--pillar-soft, var(--teal-soft));
+  color: var(--pillar-text, var(--teal-text));
+  font-family: var(--font-display);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.sy-icon-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px 4px 20px 4px;
+  background: var(--pillar, var(--brand-teal));
+  color: var(--pillar-icon, var(--on-inverse));
+  flex: none;
+  width: 60px;
+  height: 60px;
+  box-shadow: 0 8px 18px rgba(0, 40, 46, .16);
+}
+
+.sy-icon-tile svg {
+  width: 30px;
+  height: 30px;
+}
+
+.sy-icon-tile--lg {
+  border-radius: var(--leaf);
+  width: 72px;
+  height: 72px;
+}
+
+.sy-icon-tile--lg svg {
+  width: 34px;
+  height: 34px;
+}
+
+.sy-photo {
+  --a: var(--brand-teal);
+  --b: var(--brand-ocean);
+  --c: var(--brand-green);
+  --d: var(--brand-gold);
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: radial-gradient(circle at 88% 12%, var(--b) 0 30%, transparent 30.5%),
+    radial-gradient(ellipse 48% 42% at 28% 108%, var(--c) 0 99%, transparent 100%),
+    radial-gradient(ellipse 34% 30% at 94% 104%, var(--d) 0 99%, transparent 100%),
+    var(--a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sy-photo--ocean {
+  --a: var(--brand-ocean);
+  --b: var(--brand-teal);
+  --c: var(--brand-gold);
+  --d: var(--brand-green);
+}
+
+.sy-photo__label {
+  position: relative;
+  z-index: 1;
+  max-width: 80%;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  background: rgba(0, 34, 38, .72);
+  color: var(--on-inverse);
+  font-size: 13px;
+  line-height: 20px;
+  text-align: center;
+}
+
+.sy-figure {
+  margin: 0;
+}
+
+.sy-figure figcaption {
+  margin-top: var(--space-2);
+}
+
+.sy-photo-round {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: var(--leaf);
+}
+
+img.sy-pillar__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--leaf);
+  display: block;
+  background: var(--surface-alt);
+}

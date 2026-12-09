@@ -1,20 +1,15 @@
 <!--
 title: About us
+crumb: About
 description: Who SYNC Foundation is: our vision, mission, five core values, the frameworks we align with, our RRC registration, and our team and governance.
 nav: about
+banner: banner-about
+eyebrow: About SYNC Foundation
+heading: Youth-led, community-first
+lead: SYNC Foundation is a registered, youth-led South Sudanese national organisation. Our name stands for Sustaining Youth, Nature & Communities.
 -->
-    <section class="sy-page-hero" aria-labelledby="page-title">
-      <img class="sy-page-hero__bg" src="assets/img/photos/banner-about.webp" alt="" width="1600" height="560" fetchpriority="high">
-      <div class="sy-container">
-        <ol class="sy-breadcrumb" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">About</li></ol>
-        <p class="sy-eyebrow">About SYNC Foundation</p>
-        <h1 id="page-title">Youth-led, community-first</h1>
-        <p class="sy-lead">SYNC Foundation is a registered, youth-led South Sudanese national organisation. Our name stands for Sustaining Youth, Nature &amp; Communities.</p>
-      </div>
-    </section>
-
     <!-- Overview -->
-    <section class="sy-section sy-overlap" aria-labelledby="overview-title">
+    <section class="sy-section" aria-labelledby="overview-title">
       <div class="sy-container sy-split">
         <div>
           <p class="sy-eyebrow"><span data-icon="leaf"></span>Overview</p>
@@ -31,7 +26,7 @@ nav: about
       </div>
     </section>
 
-    <!-- Vision & mission -->
+    <!-- Vision and mission -->
     <section class="sy-section sy-section--alt" aria-labelledby="vm-title">
       <div class="sy-container">
         <h2 id="vm-title" class="sy-visually-hidden">Vision and mission</h2>
@@ -57,50 +52,28 @@ nav: about
           <p class="sy-eyebrow"><span data-icon="leaf"></span>Core values</p>
           <h2 id="values-title">What we stand for</h2>
         </div>
-        <ol class="sy-values sy-values--cards">
-          <li><div><h3>Youth Empowerment</h3><p>We invest in young people’s skills, leadership, creativity and civic participation.</p></div></li>
-          <li><div><h3>Integrity &amp; Accountability</h3><p>Ethical conduct, transparency and responsible resource management.</p></div></li>
-          <li><div><h3>Community Ownership</h3><p>Communities at the centre of planning, decisions and implementation.</p></div></li>
-          <li><div><h3>Innovation &amp; Technology</h3><p>Practical ideas and digital tools that solve local problems.</p></div></li>
-          <li><div><h3>Equity &amp; Inclusion</h3><p>Programs that reach and include everyone, especially those most often left out.</p></div></li>
-        </ol>
+        {{values}}
       </div>
     </section>
 
-    <!-- Alignment & registration -->
+    <!-- Alignment and registration -->
     <section class="sy-section sy-section--alt" aria-labelledby="align-title">
       <div class="sy-container sy-split sy-split--top">
         <div>
           <p class="sy-eyebrow"><span data-icon="leaf"></span>Alignment</p>
           <h2 id="align-title">Part of a bigger plan</h2>
           <p>Our programs are designed to support national priorities and global commitments, so that our work adds to what government and partners are already doing.</p>
-          <ul class="sy-frameworks sy-mt-8">
-            <li><span data-icon="landmark"></span>South Sudan National Development Strategy (NDS)</li>
-            <li><span data-icon="heart-pulse"></span>Ministry of Health and Ministry of Culture objectives</li>
-            <li><span data-icon="globe"></span>Sustainable Development Goals (SDGs)</li>
-            <li><span data-icon="map"></span>African Union Agenda 2063</li>
-            <li><span data-icon="sprout"></span>Climate-resilience frameworks</li>
-          </ul>
+          {{frameworks}}
         </div>
         <div>
           <p class="sy-eyebrow"><span data-icon="shield-check"></span>Registration</p>
           <h2>Registered and accountable</h2>
-          <table class="sy-facts">
-            <caption class="sy-visually-hidden">Registration details</caption>
-            <tbody>
-              <tr><th scope="row">Status</th><td>Registered National Organization</td></tr>
-              <tr><th scope="row">Registered with</th><td>Relief and Rehabilitation Commission (RRC), Republic of South Sudan</td></tr>
-              <tr><th scope="row">Registration no.</th><td>6257</td></tr>
-              <tr><th scope="row">Legal basis</th><td>Chapter 3, Section 10 of the NGOs Act, 2016</td></tr>
-              <tr><th scope="row">Registered on</th><td>3 February 2026</td></tr>
-              <tr><th scope="row">Head office</th><td>Juba, South Sudan</td></tr>
-            </tbody>
-          </table>
+          {{reg-table}}
         </div>
       </div>
     </section>
 
-    <!-- Team & governance -->
+    <!-- Team and governance -->
     <section class="sy-section" id="team" aria-labelledby="team-title">
       <div class="sy-container">
         <div class="sy-section-head sy-section-head--split">
@@ -112,41 +85,12 @@ nav: about
         </div>
 
         <h3>Board of Directors</h3>
-        <div class="sy-grid sy-grid--4 sy-mt-8">
-          <div class="sy-person"><div class="sy-person__avatar"><span data-icon="user"></span></div><h3>Chairperson</h3><p>Name to be announced</p></div>
-          <div class="sy-person"><div class="sy-person__avatar"><span data-icon="user"></span></div><h3>Vice-Chair</h3><p>Name to be announced</p></div>
-          <div class="sy-person"><div class="sy-person__avatar"><span data-icon="user"></span></div><h3>Secretary</h3><p>Name to be announced</p></div>
-          <div class="sy-person"><div class="sy-person__avatar"><span data-icon="user"></span></div><h3>Treasurer</h3><p>Name to be announced</p></div>
-        </div>
+        {{board}}
         <p class="sy-caption sy-mt-8">The Board also includes two to five ordinary members.</p>
 
         <h3 class="sy-mt-12">How we are organised</h3>
-        <div class="sy-org sy-mt-8" role="img" aria-label="Organisation chart: the Board of Directors oversees the Executive Director, who leads five departments and units.">
-          <div class="sy-org__node sy-org__node--top">Board of Directors</div>
-          <div class="sy-org__node sy-org__node--ed">Executive Director</div>
-          <div class="sy-org__units">
-            <div class="sy-org__unit">Department / unit 1</div>
-            <div class="sy-org__unit">Department / unit 2</div>
-            <div class="sy-org__unit">Department / unit 3</div>
-            <div class="sy-org__unit">Department / unit 4</div>
-            <div class="sy-org__unit">Department / unit 5</div>
-          </div>
-        </div>
+        {{org-chart}}
       </div>
     </section>
 
-    <section class="sy-section sy-section--tight" aria-labelledby="cta-title">
-      <div class="sy-container">
-        <div class="sy-cta">
-          <div>
-            <p class="sy-eyebrow">Get involved</p>
-            <h2 id="cta-title">Share our vision? Work with us.</h2>
-            <p>Partner with us, join the Youth Volunteer Corps or support the work with a gift.</p>
-          </div>
-          <div class="sy-btn-row">
-            <a class="sy-btn sy-btn--primary" href="get-involved.html">Get involved</a>
-            <a class="sy-btn sy-btn--donate" href="donate.html">Donate</a>
-          </div>
-        </div>
-      </div>
-    </section>
+    {{cta involved}}

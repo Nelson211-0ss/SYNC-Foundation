@@ -56,7 +56,7 @@
                     <p class="sy-eyebrow">One connected approach</p>
                     <h3>Seven pillars, led by young people</h3>
                     <p>Health, water, food, skills, data, culture and protection work together.</p>
-                    <div class="sy-btn-row"><a class="sy-pill-btn sy-pill-btn--sm" href="../get-involved/#partner">Partner with us</a><a class="sy-pill-btn sy-pill-btn--sm sy-pill-btn--outline" href="../donate/">Donate</a></div>
+                    <div class="sy-btn-row"><a class="sy-pill-btn sy-pill-btn--sm" href="../get-involved/#partner">Partner with us</a><a class="sy-pill-btn sy-pill-btn--outline sy-pill-btn--sm" href="../donate/">Donate</a></div>
                   </div>
                 </aside>
               </div>
@@ -76,22 +76,22 @@
 
   <main id="main">
 <section class="sy-page-hero" aria-labelledby="page-title">
-      <img class="sy-page-hero__bg" src="../assets/img/photos/banner-involved.webp" alt="" width="1600" height="560" fetchpriority="high">
-      <div class="sy-container">
-        <ol class="sy-breadcrumb" aria-label="Breadcrumb"><li><a href="../">Home</a></li><li aria-current="page">Get involved</li></ol>
-        <p class="sy-eyebrow">Get involved</p>
-        <h1 id="page-title">Lead change with us</h1>
-        <p class="sy-lead">Partner with us, volunteer your time and skills, or build your career with a youth-led organisation.</p>
-        <div class="sy-btn-row sy-mt-8">
-          <a class="sy-btn sy-btn--primary" href="#partner">Partner with us</a>
-          <a class="sy-btn sy-btn--secondary" href="#volunteer">Volunteer</a>
-          <a class="sy-btn sy-btn--secondary" href="#careers">Careers</a>
-        </div>
-      </div>
-    </section>
+  <img class="sy-page-hero__bg" src="../assets/img/photos/banner-involved.webp" alt="" width="1600" height="560" fetchpriority="high">
+  <div class="sy-container">
+    <ol class="sy-breadcrumb" aria-label="Breadcrumb"><li><a href="../">Home</a></li><li aria-current="page">Get involved</li></ol>
+    <p class="sy-eyebrow">Get involved</p>
+    <h1 id="page-title">Lead change with us</h1>
+    <p class="sy-lead">Partner with us, volunteer your time and skills, or build your career with a youth-led organisation.</p>
+    <div class="sy-btn-row sy-mt-8">
+  <a class="sy-btn sy-btn--primary" href="#partner">Partner with us</a>
+  <a class="sy-btn sy-btn--secondary" href="#volunteer">Volunteer</a>
+  <a class="sy-btn sy-btn--secondary" href="#careers">Careers</a>
+</div>
+  </div>
+</section>
 
-    <!-- Partner -->
-    <section class="sy-section sy-overlap" id="partner" aria-labelledby="partner-title">
+<!-- Partner -->
+    <section class="sy-overlap sy-section" id="partner" aria-labelledby="partner-title">
       <div class="sy-container sy-split sy-split--top">
         <div>
           <p class="sy-eyebrow"><span data-icon="handshake"></span>Partner with us</p>
@@ -105,42 +105,40 @@
           </ul>
         </div>
         <div class="sy-form-card" data-reveal>
-          <h3>Tell us about your organisation</h3>
-          <form class="sy-form" data-sy-form novalidate>
-            <input type="hidden" name="form" value="partner">
-            <div class="sy-form__row">
-              <div class="sy-field">
-                <label for="p-name">Full name <span class="sy-req" aria-hidden="true">*</span></label>
-                <input id="p-name" name="name" type="text" autocomplete="name" required data-error="Enter your full name." aria-describedby="p-name-err">
-                <p class="sy-field__error" id="p-name-err" aria-live="polite"></p>
-              </div>
-              <div class="sy-field">
-                <label for="p-org">Organisation <span class="sy-req" aria-hidden="true">*</span></label>
-                <input id="p-org" name="organisation" type="text" autocomplete="organization" required data-error="Enter the name of your organisation." aria-describedby="p-org-err">
-                <p class="sy-field__error" id="p-org-err" aria-live="polite"></p>
-              </div>
-            </div>
-            <div class="sy-field">
-              <label for="p-email">Email <span class="sy-req" aria-hidden="true">*</span></label>
-              <input id="p-email" name="email" type="email" autocomplete="email" required data-error="Enter a full email address, like name@example.org" aria-describedby="p-email-err">
-              <p class="sy-field__error" id="p-email-err" aria-live="polite"></p>
-            </div>
-            <div class="sy-field">
-              <label for="p-type">Type of organisation</label>
-              <select id="p-type" name="type">
-                <option>NGO</option><option>UN agency</option><option>Government</option><option>Donor or foundation</option><option>Private sector</option><option>Other</option>
-              </select>
-            </div>
-            <div class="sy-field">
-              <label for="p-msg">How would you like to work together? <span class="sy-req" aria-hidden="true">*</span></label>
-              <textarea id="p-msg" name="message" required data-error="Tell us briefly how you would like to work together." aria-describedby="p-msg-help p-msg-err"></textarea>
-              <p class="sy-field__help" id="p-msg-help">For example, the pillar, location and timing you have in mind.</p>
-              <p class="sy-field__error" id="p-msg-err" aria-live="polite"></p>
-            </div>
-            <div class="sy-form__status" role="status" tabindex="-1" hidden></div>
-            <div><button class="sy-btn sy-btn--primary" type="submit">Send enquiry</button></div>
-          </form>
-        </div>
+  <h3>Tell us about your organisation</h3>
+  <form class="sy-form" data-sy-form novalidate>
+    <input type="hidden" name="form" value="partner">
+<div class="sy-form__row">
+<div class="sy-field">
+  <label for="p-name">Full name <span class="sy-req" aria-hidden="true">*</span></label>
+  <input id="p-name" name="name" required data-error="Enter your full name." aria-describedby="p-name-err" type="text" autocomplete="name">
+  <p class="sy-field__error" id="p-name-err" aria-live="polite"></p>
+</div>
+<div class="sy-field">
+  <label for="p-organisation">Organisation <span class="sy-req" aria-hidden="true">*</span></label>
+  <input id="p-organisation" name="organisation" required data-error="Enter the name of your organisation." aria-describedby="p-organisation-err" type="text" autocomplete="organization">
+  <p class="sy-field__error" id="p-organisation-err" aria-live="polite"></p>
+</div>
+</div>
+<div class="sy-field">
+  <label for="p-email">Email <span class="sy-req" aria-hidden="true">*</span></label>
+  <input id="p-email" name="email" required data-error="Enter a full email address, like name@example.org" aria-describedby="p-email-err" type="email" autocomplete="email">
+  <p class="sy-field__error" id="p-email-err" aria-live="polite"></p>
+</div>
+<div class="sy-field">
+  <label for="p-type">Type of organisation</label>
+  <select id="p-type" name="type"><option>NGO</option><option>UN agency</option><option>Government</option><option>Donor or foundation</option><option>Private sector</option><option>Other</option></select>
+</div>
+<div class="sy-field">
+  <label for="p-msg">How would you like to work together? <span class="sy-req" aria-hidden="true">*</span></label>
+  <textarea id="p-msg" name="message" required data-error="Tell us briefly how you would like to work together." aria-describedby="p-msg-help p-msg-err"></textarea>
+  <p class="sy-field__help" id="p-msg-help">For example, the pillar, location and timing you have in mind.</p>
+  <p class="sy-field__error" id="p-msg-err" aria-live="polite"></p>
+</div>
+    <div class="sy-form__status" role="status" tabindex="-1" hidden></div>
+    <div><button class="sy-btn sy-btn--primary" type="submit">Send enquiry</button></div>
+  </form>
+</div>
       </div>
     </section>
 
@@ -156,46 +154,46 @@
           </figure>
         </div>
         <div class="sy-form-card" data-reveal>
-          <h3>Join the Corps</h3>
-          <form class="sy-form" data-sy-form novalidate>
-            <input type="hidden" name="form" value="volunteer">
-            <div class="sy-form__row">
-              <div class="sy-field">
-                <label for="v-name">Full name <span class="sy-req" aria-hidden="true">*</span></label>
-                <input id="v-name" name="name" type="text" autocomplete="name" required data-error="Enter your full name." aria-describedby="v-name-help v-name-err">
-                <p class="sy-field__help" id="v-name-help">As you would like us to address you.</p>
-                <p class="sy-field__error" id="v-name-err" aria-live="polite"></p>
-              </div>
-              <div class="sy-field">
-                <label for="v-phone">Phone <span class="sy-req" aria-hidden="true">*</span></label>
-                <input id="v-phone" name="phone" type="tel" autocomplete="tel" required data-error="Enter a phone number we can call or message." aria-describedby="v-phone-err">
-                <p class="sy-field__error" id="v-phone-err" aria-live="polite"></p>
-              </div>
-            </div>
-            <div class="sy-form__row">
-              <div class="sy-field">
-                <label for="v-email">Email</label>
-                <input id="v-email" name="email" type="email" autocomplete="email" data-error="Enter a full email address, like name@example.org" aria-describedby="v-email-err">
-                <p class="sy-field__error" id="v-email-err" aria-live="polite"></p>
-              </div>
-              <div class="sy-field">
-                <label for="v-place">Town or county <span class="sy-req" aria-hidden="true">*</span></label>
-                <input id="v-place" name="location" type="text" required data-error="Tell us where you live, so we can match you to a project." aria-describedby="v-place-err">
-                <p class="sy-field__error" id="v-place-err" aria-live="polite"></p>
-              </div>
-            </div>
-            <fieldset class="sy-field">
-              <legend>Which pillars interest you?</legend>
-              <label class="sy-choice"><input type="checkbox" name="pillars" value="Health"> Health</label>
-              <label class="sy-choice"><input type="checkbox" name="pillars" value="WASH"> Water, sanitation &amp; hygiene (WASH)</label>
-              <label class="sy-choice"><input type="checkbox" name="pillars" value="Food Security"> Food security &amp; climate</label>
-              <label class="sy-choice"><input type="checkbox" name="pillars" value="Data"> Data &amp; digital innovation</label>
-              <label class="sy-choice"><input type="checkbox" name="pillars" value="Culture"> Culture &amp; heritage</label>
-            </fieldset>
-            <div class="sy-form__status" role="status" tabindex="-1" hidden></div>
-            <div><button class="sy-btn sy-btn--primary" type="submit">Send application</button></div>
-          </form>
-        </div>
+  <h3>Join the Corps</h3>
+  <form class="sy-form" data-sy-form novalidate>
+    <input type="hidden" name="form" value="volunteer">
+<div class="sy-form__row">
+<div class="sy-field">
+  <label for="v-name">Full name <span class="sy-req" aria-hidden="true">*</span></label>
+  <input id="v-name" name="name" required data-error="Enter your full name." aria-describedby="v-name-help v-name-err" type="text" autocomplete="name">
+  <p class="sy-field__help" id="v-name-help">As you would like us to address you.</p>
+  <p class="sy-field__error" id="v-name-err" aria-live="polite"></p>
+</div>
+<div class="sy-field">
+  <label for="v-phone">Phone <span class="sy-req" aria-hidden="true">*</span></label>
+  <input id="v-phone" name="phone" required data-error="Enter a phone number we can call or message." aria-describedby="v-phone-err" type="tel" autocomplete="tel">
+  <p class="sy-field__error" id="v-phone-err" aria-live="polite"></p>
+</div>
+</div>
+<div class="sy-form__row">
+<div class="sy-field">
+  <label for="v-email">Email</label>
+  <input id="v-email" name="email" data-error="Enter a full email address, like name@example.org" aria-describedby="v-email-err" type="email" autocomplete="email">
+  <p class="sy-field__error" id="v-email-err" aria-live="polite"></p>
+</div>
+<div class="sy-field">
+  <label for="v-place">Town or county <span class="sy-req" aria-hidden="true">*</span></label>
+  <input id="v-place" name="location" required data-error="Tell us where you live, so we can match you to a project." aria-describedby="v-place-err" type="text">
+  <p class="sy-field__error" id="v-place-err" aria-live="polite"></p>
+</div>
+</div>
+<fieldset class="sy-field">
+  <legend>Which pillars interest you?</legend>
+  <label class="sy-choice"><input type="checkbox" name="pillars" value="Health"> Health</label>
+  <label class="sy-choice"><input type="checkbox" name="pillars" value="WASH"> Water, sanitation &amp; hygiene (WASH)</label>
+  <label class="sy-choice"><input type="checkbox" name="pillars" value="Food Security"> Food security &amp; climate</label>
+  <label class="sy-choice"><input type="checkbox" name="pillars" value="Data"> Data &amp; digital innovation</label>
+  <label class="sy-choice"><input type="checkbox" name="pillars" value="Culture"> Culture &amp; heritage</label>
+</fieldset>
+    <div class="sy-form__status" role="status" tabindex="-1" hidden></div>
+    <div><button class="sy-btn sy-btn--primary" type="submit">Send application</button></div>
+  </form>
+</div>
       </div>
     </section>
 

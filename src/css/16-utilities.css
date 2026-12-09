@@ -1,0 +1,18 @@
+/* Small helper classes */
+
+.sy-visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.sy-mt-8 {
+  margin-top: var(--space-8);
+}
+
+.sy-mt-12 {
+  margin-top: var(--space-12);
+}

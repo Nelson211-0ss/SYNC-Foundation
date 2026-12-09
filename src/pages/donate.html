@@ -2,28 +2,18 @@
 title: Donate
 description: Support SYNC Foundation. Your gift helps young people and communities in South Sudan lead sustainable development.
 nav: donate
+banner: banner-donate
+eyebrow: Donate
+heading: Your gift, in young hands
+lead: Every gift supports young people and communities to lead lasting change in health, water, food, skills, data, culture and protection.
 -->
-    <section class="sy-page-hero" aria-labelledby="page-title">
-      <img class="sy-page-hero__bg" src="assets/img/photos/banner-donate.webp" alt="" width="1600" height="560" fetchpriority="high">
-      <div class="sy-container">
-        <ol class="sy-breadcrumb" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Donate</li></ol>
-        <p class="sy-eyebrow">Donate</p>
-        <h1 id="page-title">Your gift, in young hands</h1>
-        <p class="sy-lead">Every gift supports young people and communities to lead lasting change in health, water, food, skills, data, culture and protection.</p>
-      </div>
-    </section>
-
-    <section class="sy-section sy-overlap" aria-labelledby="supports-title">
+    <section class="sy-section" aria-labelledby="supports-title">
       <div class="sy-container">
         <div class="sy-section-head">
           <p class="sy-eyebrow"><span data-icon="heart"></span>What your gift supports</p>
           <h2 id="supports-title">Where your money goes</h2>
         </div>
-        <div class="sy-grid sy-grid--3">
-          <article class="sy-card sy-card--program is-health"><span class="sy-icon-tile"><span data-icon="heart-pulse"></span></span><h3>Healthier families</h3><p>Community health outreach, immunization support and nutrition screening.</p></article>
-          <article class="sy-card sy-card--program is-wash"><span class="sy-icon-tile"><span data-icon="droplet"></span></span><h3>Clean water and dignity</h3><p>Safe water, sanitation and hygiene for communities and schools.</p></article>
-          <article class="sy-card sy-card--program is-youth"><span class="sy-icon-tile"><span data-icon="users"></span></span><h3>Young leaders</h3><p>Skills training and the Youth Volunteer Corps.</p></article>
-        </div>
+        {{pillar-cards gift}}
       </div>
     </section>
 
@@ -60,7 +50,7 @@ nav: donate
       <div class="sy-container">
         <div class="sy-callout sy-callout--deep">
           <h2 id="trust-title" class="sy-h-card">Our promise to donors</h2>
-          <p class="sy-mt-8">SYNC Foundation is a <strong>Registered National Organization</strong> with the Relief and Rehabilitation Commission (RRC), Republic of South Sudan, Reg. No. 6257. We are committed to integrity, transparency and responsible resource management, and we only publish verified results.</p>
+          <p class="sy-mt-8">{{site.name}} is a <strong>{{reg.status}}</strong> with the {{reg.body}}, Reg. No. {{reg.number}}. We are committed to integrity, transparency and responsible resource management, and we only publish verified results.</p>
         </div>
       </div>
     </section>

@@ -1,0 +1,121 @@
+/* Design tokens (colours, type, spacing, radius) from the brand guidelines */
+
+:root {
+  --brand-deep: #00444C;
+  --brand-ocean: #00587C;
+  --brand-teal: #007C84;
+  --brand-green: #50A43C;
+  --brand-gold: #D4942C;
+  --brand-slate: #5C5C5C;
+  --green-text: #3B7A2C;
+  --gold-text: #946010;
+  --teal-text: #006A71;
+  --ocean-text: #00587C;
+  --green-soft: #E6F2E1;
+  --gold-soft: #FBF1DF;
+  --teal-soft: #E3F1F2;
+  --ocean-soft: #E2EEF4;
+  --surface: #FFFFFF;
+  --surface-alt: #F7F4EC;
+  --surface-inverse: #00444C;
+  --ink: #1F2A2E;
+  --ink-muted: #5C5C5C;
+  --on-inverse: #FFFFFF;
+  --on-gold: #1F2A2E;
+  --line: #DDE3E2;
+  --line-strong: #7E8F8E;
+  --focus: #946010;
+  --focus-inverse: #E9B45A;
+  --danger: #B3261E;
+  --green-on-dark: #86C96F;
+  --teal-on-dark: #5FC2C9;
+  --ocean-on-dark: #6FB3D6;
+  --muted-on-dark: #C9DADA;
+  --text-on-dark: #E3EDED;
+  --ease-out: cubic-bezier(.2,.7,.2,1);
+  --font-display: Montserrat, "Segoe UI", Arial, sans-serif;
+  --font-body: "Open Sans", "Segoe UI", Arial, sans-serif;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-leaf: 32px;
+  --radius-pill: 999px;
+  --leaf: var(--radius-leaf) var(--radius-sm) var(--radius-leaf) var(--radius-sm);
+  --container-max: 1200px;
+  --prose-max: 680px;
+  --gutter: var(--space-4);
+  --section-pad: var(--space-16);
+  --header-h: 64px;
+  --shadow-soft: 0 12px 32px rgba(0, 68, 76, 0.12);
+}
+
+@media (min-width: 640px) {
+  :root {
+    --gutter: var(--space-8);
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --section-pad: var(--space-24);
+    --header-h: 80px;
+  }
+}
+
+.is-health {
+  --pillar: var(--brand-teal);
+  --pillar-soft: var(--teal-soft);
+  --pillar-text: var(--teal-text);
+  --pillar-icon: var(--on-inverse);
+}
+
+.is-wash {
+  --pillar: var(--brand-ocean);
+  --pillar-soft: var(--ocean-soft);
+  --pillar-text: var(--ocean-text);
+  --pillar-icon: var(--on-inverse);
+}
+
+.is-food {
+  --pillar: var(--brand-green);
+  --pillar-soft: var(--green-soft);
+  --pillar-text: var(--green-text);
+  --pillar-icon: var(--on-inverse);
+}
+
+.is-youth {
+  --pillar: var(--brand-gold);
+  --pillar-soft: var(--gold-soft);
+  --pillar-text: var(--gold-text);
+  --pillar-icon: var(--on-gold);
+}
+
+.is-data {
+  --pillar: var(--brand-deep);
+  --pillar-soft: #ECEFEE;
+  --pillar-text: var(--brand-deep);
+  --pillar-icon: var(--on-inverse);
+}
+
+.is-culture {
+  --pillar: var(--brand-gold);
+  --pillar-soft: var(--gold-soft);
+  --pillar-text: var(--gold-text);
+  --pillar-icon: var(--on-gold);
+}
+
+.is-gbv {
+  --pillar: var(--brand-teal);
+  --pillar-soft: var(--teal-soft);
+  --pillar-text: var(--teal-text);
+  --pillar-icon: var(--on-inverse);
+}
