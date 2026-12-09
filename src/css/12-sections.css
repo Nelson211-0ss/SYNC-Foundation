@@ -322,6 +322,12 @@
   }
 }
 
+@media (min-width: 1024px) {
+  .sy-impactpanel--solo {
+    grid-template-columns: 1fr;
+  }
+}
+
 .sy-ways {
   list-style: none;
   display: flex;

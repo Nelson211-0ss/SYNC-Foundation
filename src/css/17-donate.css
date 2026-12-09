@@ -1,0 +1,61 @@
+/* Donate page */
+
+.sy-give {
+  display: grid;
+  gap: var(--space-12);
+  align-items: center;
+}
+
+.sy-givecard {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-8) var(--space-6);
+  border-radius: 32px;
+  background: var(--surface-inverse);
+  color: var(--on-inverse);
+  box-shadow: var(--shadow-soft);
+}
+
+.sy-givecard__title {
+  color: var(--on-inverse);
+  font-size: 22px;
+}
+
+.sy-giveway {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.sy-giveway h4 {
+  color: var(--on-inverse);
+  font-size: 19px;
+  margin-bottom: var(--space-2);
+}
+
+.sy-giveway p {
+  color: var(--text-on-dark);
+  margin-bottom: var(--space-4);
+}
+
+.sy-givecard__note {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  color: var(--muted-on-dark);
+  font-size: 15px;
+}
+
+@media (min-width: 1024px) {
+  .sy-give {
+    grid-template-columns: 1fr 1.05fr;
+  }
+
+  .sy-givecard {
+    padding: var(--space-12);
+  }
+}
