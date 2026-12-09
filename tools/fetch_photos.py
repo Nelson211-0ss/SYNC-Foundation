@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Downloads the freely licensed South Sudan photos used on the site from Wikimedia
-Commons, crops them to the layouts, saves WebP files to site/assets/img/photos/
+Commons, crops them to the layouts, saves WebP files to assets/img/photos/
 and writes the photo credits page (src/pages/credits.html).
 
 Run:  python -X utf8 tools/fetch_photos.py [cache_dir]
@@ -15,7 +15,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "tools", ".photo-cache")
-OUT = os.path.join(ROOT, "site", "assets", "img", "photos")
+OUT = os.path.join(ROOT, "assets", "img", "photos")
 UA = "sync-foundation-site-builder/1.0"
 os.makedirs(CACHE, exist_ok=True)
 os.makedirs(OUT, exist_ok=True)

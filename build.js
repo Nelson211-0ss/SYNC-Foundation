@@ -2,7 +2,7 @@
 /*
   SYNC Foundation static site builder.
   Wraps each page in src/pages/ with the shared head, header and footer,
-  and writes the finished HTML to site/.  Run:  node build.js
+  and writes the finished pages next to src/: index.html, about/index.html, and so on.  Run:  node build.js
 
   Each page starts with a settings block:
     <!--
@@ -15,7 +15,7 @@ const fs = require('fs');
 const path = require('path');
 
 const SRC = path.join(__dirname, 'src', 'pages');
-const OUT = path.join(__dirname, 'site');
+const OUT = __dirname;
 
 // Change these once the open items in README.md are confirmed.
 const SITE = {
@@ -225,8 +225,37 @@ ${addReveal(body.trim())}
 `;
 }
 
+// Clean URLs: every page except Home is written to <name>/index.html, so it is served as /<name>/
+// with no ".html". Links are rewritten to relative paths (so the site also works in a sub-folder).
+function cleanLinks(html, base) {
+  return html.replace(/\b(href|src)="([^"]*)"/g, (m, attr, value) => {
+    if (/^(https?:|mailto:|tel:|#|data:)/.test(value)) return m;
+    const page = value.match(/^([\w-]+)\.html(#[\w-]*)?$/);
+    if (page) {
+      const target = page[1] === 'index' ? base || './' : `${base}${page[1]}/`;
+      return `${attr}="${target}${page[2] || ''}"`;
+    }
+    if (value.startsWith('assets/')) return `${attr}="${base}${value}"`;
+    return m;
+  });
+}
+
+// Remove the previous build (old .html files and page folders) before writing the new one.
+const KEEP = new Set(['src', 'tools', 'assets', 'node_modules', '.git']);
+fs.readdirSync(__dirname, { withFileTypes: true }).forEach((e) => {
+  if (e.isFile() && e.name.endsWith('.html')) fs.rmSync(path.join(__dirname, e.name));
+  if (e.isDirectory() && !KEEP.has(e.name) && fs.existsSync(path.join(__dirname, e.name, 'index.html'))) {
+    fs.rmSync(path.join(__dirname, e.name), { recursive: true });
+  }
+});
+
 const pages = fs.readdirSync(SRC).filter((f) => f.endsWith('.html'));
 pages.forEach((f) => {
-  fs.writeFileSync(path.join(OUT, f), layout(parse(path.join(SRC, f))));
-  console.log('built site/' + f);
+  const slug = f.replace(/\.html$/, '');
+  const home = slug === 'index';
+  const html = cleanLinks(layout(parse(path.join(SRC, f))), home ? '' : '../');
+  const dir = home ? OUT : path.join(OUT, slug);
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), html);
+  console.log('built ' + (home ? '/' : '/' + slug + '/'));
 });
