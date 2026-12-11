@@ -271,7 +271,7 @@
   border-radius: 22px 4px 22px 4px;
   background: var(--pillar);
   color: var(--pillar-icon);
-  box-shadow: 0 8px 18px rgba(0, 40, 46, .16);
+  box-shadow: none;
 }
 
 .sy-soft-grid {
@@ -325,7 +325,7 @@
   border-radius: 50%;
   background: var(--surface);
   color: var(--green-text);
-  box-shadow: 0 4px 12px rgba(0, 40, 46, .1);
+  box-shadow: none;
 }
 
 .sy-soft--teal h3 > [data-icon] {
@@ -405,10 +405,10 @@
   width: 64px;
   height: 64px;
   bottom: -32px;
-  background: var(--pillar);
-  color: var(--pillar-icon);
+  background: var(--brand-deep);
+  color: #fff;
   border: 0;
-  box-shadow: 0 0 0 5px var(--surface), 0 10px 22px rgba(0, 40, 46, .2);
+  box-shadow: 0 0 0 5px var(--surface);
 }
 
 .sy-camp__badge svg {
@@ -493,7 +493,7 @@
   width: 52px;
   height: 52px;
   font-size: 20px;
-  box-shadow: 0 6px 14px rgba(0, 40, 46, .16);
+  box-shadow: none;
 }
 
 .sy-vcard:nth-child(2) .sy-vcard__num {

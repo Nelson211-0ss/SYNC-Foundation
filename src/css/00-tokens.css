@@ -33,8 +33,9 @@
   --muted-on-dark: #C9DADA;
   --text-on-dark: #E3EDED;
   --ease-out: cubic-bezier(.2,.7,.2,1);
-  --font-display: Montserrat, "Segoe UI", Arial, sans-serif;
-  --font-body: "Open Sans", "Segoe UI", Arial, sans-serif;
+  --font-heading: "Young Serif", Georgia, "Times New Roman", serif;
+  --font-display: Inter, "Segoe UI", Arial, sans-serif;
+  --font-body: Inter, "Segoe UI", Arial, sans-serif;
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 12px;
@@ -55,7 +56,7 @@
   --gutter: var(--space-4);
   --section-pad: var(--space-16);
   --header-h: 64px;
-  --shadow-soft: 0 12px 32px rgba(0, 68, 76, 0.12);
+  --shadow-soft: none;
 }
 
 @media (min-width: 640px) {

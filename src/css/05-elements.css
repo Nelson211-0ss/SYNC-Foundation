@@ -40,7 +40,7 @@
   flex: none;
   width: 60px;
   height: 60px;
-  box-shadow: 0 8px 18px rgba(0, 40, 46, .16);
+  box-shadow: none;
 }
 
 .sy-icon-tile svg {

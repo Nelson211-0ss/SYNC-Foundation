@@ -67,7 +67,7 @@
 }
 
 .sy-header.is-scrolled {
-  box-shadow: 0 6px 24px rgba(0, 68, 76, .1);
+  box-shadow: none;
 }
 
 .sy-header__inner {

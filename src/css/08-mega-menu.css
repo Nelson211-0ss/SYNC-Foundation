@@ -179,7 +179,7 @@
     border-top: 1px solid var(--line);
     border-bottom: 1px solid var(--line);
     border-radius: 0;
-    box-shadow: 0 24px 48px rgba(0, 40, 46, .18);
+    box-shadow: none;
     padding: var(--space-6) max(var(--gutter), calc((100% - var(--container-max)) / 2));
   }
 

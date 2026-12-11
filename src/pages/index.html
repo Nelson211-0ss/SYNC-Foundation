@@ -8,18 +8,14 @@ nav: home
 
     <!-- How we help -->
     <section class="sy-section sy-overlap" aria-labelledby="help-title">
-      <div class="sy-container">
-        <div class="sy-section-head sy-section-head--split">
-          <div>
-            <p class="sy-eyebrow sy-eyebrow--line">How we help</p>
-            <h2 class="sy-h2-lg" id="help-title">Healthy people, clean water and enough food come first</h2>
-          </div>
-          <div>
-            <p class="sy-muted">Plus youth, data, culture and protection: seven connected pillars that work together.</p>
-            <a class="sy-link-arrow" href="programs.html">See all seven pillars <span data-icon="arrow-right"></span></a>
-          </div>
+      <div class="sy-container sy-helprow">
+        <div>
+          <p class="sy-eyebrow sy-eyebrow--line">How we help</p>
+          <h2 class="sy-h2-lg" id="help-title">Healthy people, clean water and enough food come first</h2>
+          {{help-cards}}
+          <a class="sy-link-arrow" href="programs.html">See all seven pillars <span data-icon="arrow-right"></span></a>
         </div>
-        {{help-cards}}
+        <img class="sy-helprow__photo" src="assets/img/photos/p-health.webp" alt="Community members at a school health club session" width="1200" height="900" loading="lazy">
       </div>
     </section>
 
@@ -83,6 +79,13 @@ nav: home
     <!-- Pillar ticker -->
     {{ticker}}
 
+    <!-- Photo strip -->
+    <section class="sy-section sy-section--tight" aria-label="Photos from South Sudan">
+      <div class="sy-container">
+        {{strip}}
+      </div>
+    </section>
+
     <!-- Support a pillar -->
     <section class="sy-section" aria-labelledby="camp-title">
       <div class="sy-container">
@@ -97,7 +100,7 @@ nav: home
     <!-- Make an impact -->
     <section class="sy-section sy-section--tight" aria-labelledby="impact-title">
       <div class="sy-container">
-        <div class="sy-impactpanel sy-impactpanel--solo">
+        <div class="sy-impactpanel">
           <div>
             <p class="sy-eyebrow sy-eyebrow--line">Give</p>
             <h2 class="sy-h2-lg" id="impact-title">Make an impact all year long</h2>
@@ -109,6 +112,7 @@ nav: home
             </ul>
             <a class="sy-pill-btn" href="donate.html">Donate now</a>
           </div>
+          {{mosaic}}
         </div>
       </div>
     </section>

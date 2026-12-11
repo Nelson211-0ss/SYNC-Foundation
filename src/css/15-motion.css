@@ -144,10 +144,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .sy-ticker {
-    transform: none;
-  }
-
   .sy-ticker__track {
     animation: none;
     flex-wrap: wrap;

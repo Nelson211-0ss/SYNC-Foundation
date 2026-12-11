@@ -151,7 +151,7 @@
   opacity: .9;
   animation: sy-float var(--t, 9s) ease-in-out infinite;
   animation-delay: var(--w, 0s);
-  box-shadow: 0 10px 24px rgba(0, 20, 24, .25);
+  box-shadow: none;
 }
 
 .sy-floaters i:nth-child(1) {
